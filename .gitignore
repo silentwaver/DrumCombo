@@ -1,0 +1,39 @@
+# 依赖与构建产物
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# 未纳入版本库的资产（模型权重、特征矩阵、课程数据、字体）
+assets/*
+!assets/audio/
+!assets/audio/**
+models/
+
+# 本地数据与日志
+*.db
+*.db-wal
+*.db-shm
+*.log
+.env
+.env.*
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+
+# 已移除的文档与归档预览（不再纳入版本库）
+docs/COPYRIGHT_ASSETS.md
+preview/
+
+# 本地设计/开发文档（保留在本地，不纳入版本库）
+USER_GUIDE.md
+BUILDING.md
+ARCHITECTURE.md
+TECHNICAL_DECISIONS.md
+DEVELOPMENT_PLAN.md
+DEVELOPMENT_STATUS.md
+TEST_REPORT.md
+KNOWN_ISSUES.md
+THIRD_PARTY_LICENSES.md
+docs/

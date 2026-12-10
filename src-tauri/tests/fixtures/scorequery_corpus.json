@@ -1,0 +1,1073 @@
+[
+ {
+  "setId": "basic-drum",
+  "courseId": "warmup",
+  "sectionId": "basic-drum:warmup:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=170&Measures=1&H=|----------------|&S=|OoooOoooOoooOooo|&K=|----------------|&Stickings=|RLRLRLRLRLRLRLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "warmup",
+  "sectionId": "basic-drum:warmup:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=190&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&T1=|----------------|&T2=|----------------|&T3=|----------------|&Stickings=|RRLLRRLLRRLLRRLL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "warmup",
+  "sectionId": "basic-drum:warmup:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=200&Measures=1&H=|----------------|&S=|OoooOoooOoooOooo|&K=|----------------|&Stickings=|RLRRLRLLRLRRLRLL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "warmup",
+  "sectionId": "basic-drum:warmup:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|ooo-ooo-ooo-ooo-|&K=|----------------|&Stickings=|RRR-RRR-RRR-RRR-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "warmup",
+  "sectionId": "basic-drum:warmup:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=120&Measures=1&H=|----------------|&S=|ooo-ooo-ooo-ooo-|&K=|----------------|&Stickings=|LLL-LLL-LLL-LLL-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "warmup",
+  "sectionId": "basic-drum:warmup:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=24&Tempo=120&Measures=1&MetronomeFreq=4&H=|------------------------|&S=|OoooooOoooooOoooooOooooo|&K=|------------------------|&Stickings=|RLRRLLRLRRLLRLRRLLRLRRLL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "hand-1",
+  "sectionId": "basic-drum:hand-1:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=1&H=|----------------|&S=|OoooOoooOoooOooo|&K=|----------------|&T1=|----------------|&T2=|----------------|&T3=|----------------|&Stickings=|cccccccccccccccc|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "hand-1",
+  "sectionId": "basic-drum:hand-1:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=1&H=|----------------|&S=|OoooOoooOoooOooo|&K=|----------------|&T1=|----------------|&T2=|----------------|&T3=|----------------|&Stickings=|LRLRLRLRLRLRLRLR|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "hand-1",
+  "sectionId": "basic-drum:hand-1:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&T1=|----------------|&T2=|----------------|&T3=|----------------|&Stickings=|RRLLRRLLRRLLRRLL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "hand-1",
+  "sectionId": "basic-drum:hand-1:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=2&H=|----------------|----------------|&S=|ooo-ooo-ooo-ooo-|ooo-ooo-ooo-ooo-|&K=|----------------|----------------|&T1=|----------------|----------------|&T2=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|RRR-RRR-RRR-RRR-|LLL-LLL-LLL-LLL-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "hand-1",
+  "sectionId": "basic-drum:hand-1:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=2&H=|----------------|----------------|&S=|ooooo-o-ooooo-o-|ooooo-o-ooooo-o-|&K=|----------------|----------------|&Stickings=|RLRLR-L-RLRLR-L-|RRLLR-L-RRLLR-L-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "hand-1",
+  "sectionId": "basic-drum:hand-1:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=4&H=|----------------|----------------|----------------|----------------|&S=|OoooOoooOoooOooo|oooooooooooooooo|ooo-ooo-ooo-ooo-|ooo-ooo-ooo-ooo-|&K=|----------------|----------------|----------------|----------------|&Stickings=|RLRLRLRLRLRLRLRL|RRLLRRLLRRLLRRLL|RRR-RRR-RRR-RRR-|LLL-LLL-LLL-LLL-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-1",
+  "sectionId": "basic-drum:foot-1:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oo--oo--oo--oo--|&K=|--oo--oo--oo--oo|&T1=|----------------|&T2=|----------------|&T3=|----------------|&Stickings=|RL--RL--RL--RL--|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-1",
+  "sectionId": "basic-drum:foot-1:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oo--oo--oo--oo--|&K=|--oo--oo--oo--oo|&T1=|----------------|&T2=|----------------|&T3=|----------------|&Stickings=|RR--RR--RR--RR--|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-1",
+  "sectionId": "basic-drum:foot-1:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oo--oo--oo--oo--|&K=|--oo--oo--oo--oo|&T1=|----------------|&T2=|----------------|&T3=|----------------|&Stickings=|LL--LL--LL--LL--|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-1",
+  "sectionId": "basic-drum:foot-1:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|rr--rr--rr--rr--|&S=|oo--oo--oo--oo--|&K=|--oo--oo--oo--oo|&T1=|----------------|&T2=|----------------|&T3=|----------------|&Stickings=|BB--BB--BB--BB--|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-1",
+  "sectionId": "basic-drum:foot-1:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=4&H=|----------------|----------------|----------------|rr--rr--rr--rr--|&S=|oo--oo--oo--oo--|oo--oo--oo--oo--|oo--oo--oo--oo--|oo--oo--oo--oo--|&K=|--oo--oo--oo--oo|--oo--oo--oo--oo|--oo--oo--oo--oo|--oo--oo--oo--oo|&T1=|----------------|----------------|----------------|----------------|&T2=|----------------|----------------|----------------|----------------|&T3=|----------------|----------------|----------------|----------------|&Stickings=|RL--RL--RL--RL--|RR--RR--RR--RR--|LL--LL--LL--LL--|BB--BB--BB--BB--|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-1",
+  "sectionId": "basic-drum:foot-1:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oo--oo--oooo----|&K=|--oo--oo----oooo|&T1=|----------------|&T2=|----------------|&T3=|----------------|&Stickings=|RL--RL--RLRL----|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-2",
+  "sectionId": "basic-drum:foot-2:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=4&H=|----------------|----------------|----------------|rr--rr--rr--rr--|&S=|oo--oo--oo--oo--|oo--oo--oo--oo--|oo--oo--oo--oo--|oo--oo--oo--oo--|&K=|--oo--oo--oo--oo|--oo--oo--oo--oo|--oo--oo--oo--oo|--oo--oo--oo--oo|&Stickings=|RR--RR--RR--RR--|LL--LL--LL--LL--|RL--RL--RL--RL--|BB--BB--BB--BB--|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-2",
+  "sectionId": "basic-drum:foot-2:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=1&H=|----------------|&S=|oo--oo--oo--oo--|&K=|--oo--oo--oo--oo|&Stickings=|RL--LR--RL--LR--|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-2",
+  "sectionId": "basic-drum:foot-2:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=1&H=|----------------|&S=|o-o-o-o-o-o-o-o-|&K=|-o-o-o-o-o-o-o-o|&Stickings=|R-L-R-L-R-L-R-L-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-2",
+  "sectionId": "basic-drum:foot-2:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=1&H=|----------------|&S=|oo--oo--o-o-o-o-|&K=|--oo--oo-o-o-o-o|&Stickings=|RL--RL--R-L-R-L-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-2",
+  "sectionId": "basic-drum:foot-2:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=1&H=|----------------|&S=|oo--oo--oooo----|&K=|--oo--oo----oooo|&Stickings=|RL--RL--RLRL----|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "foot-2",
+  "sectionId": "basic-drum:foot-2:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=70&Measures=1&H=|----------------|&S=|o--oo--oo--oo--o|&K=|-oo--oo--oo--oo-|&Stickings=|R--LR--LR--LR--L|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-jichu",
+  "sectionId": "basic-drum:grooves-jichu:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|----------------|&S=|o-o-o-o-o-o-o-o-|&K=|----------------|&Stickings=|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-jichu",
+  "sectionId": "basic-drum:grooves-jichu:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|----------------|&S=|o---o---o---o---|&K=|----------------|&Stickings=|c---c---c---c---|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-jichu",
+  "sectionId": "basic-drum:grooves-jichu:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|----------------|&S=|o-o-o-o-o-o-o-o-|&K=|----------------|&Stickings=|R-R-L-L-R-R-L-L-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-jichu",
+  "sectionId": "basic-drum:grooves-jichu:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|----------------|&T1=|----------------|&T3=|----------------|&Stickings=|R-R-B-R-R-R-B-R-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-jichu",
+  "sectionId": "basic-drum:grooves-jichu:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o-------o-------|&T1=|----------------|&T3=|----------------|&Stickings=|R-R-B-R-R-R-B-R-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-jichu",
+  "sectionId": "basic-drum:grooves-jichu:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|----------------|&S=|O-o-o-o-O-o-o-o-|&K=|----------------|&Stickings=|R-L-R-R-L-R-L-L-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-jichu",
+  "sectionId": "basic-drum:grooves-jichu:section-7",
+  "displayNumber": 7,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o-o-----o-o-----|&Stickings=|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-jichu",
+  "sectionId": "basic-drum:grooves-jichu:section-8",
+  "displayNumber": 8,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o-----o-o-----o-|&Stickings=|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-jichu",
+  "sectionId": "basic-drum:grooves-jichu:section-9",
+  "displayNumber": 9,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o-----o---o-----|&Stickings=|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-jichu",
+  "sectionId": "basic-drum:grooves-jichu:section-10",
+  "displayNumber": 10,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=3&H=|x-x-x-x-x-x-x-x-|----------------|----------------|&S=|----O-------O---|oooooooooooooooo|oooooooooooooooo|&K=|o-------o-------|----------------|----------------|&Stickings=|c-c-c-c-c-c-c-c-|cccccccccccccccc|cccccccccccccccc|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-jichu",
+  "sectionId": "basic-drum:grooves-jichu:section-11",
+  "displayNumber": 11,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|x-x-x-x-x-x-x-x-|x-x-x-x---------|&S=|----O-------O---|----O---O--OO---|&K=|o-------o-------|o---------------|&T1=|----------------|----------o--o--|&T3=|----------------|--------------o-|&Stickings=|c-c-c-c-c-c-c-c-|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-1",
+  "sectionId": "basic-drum:grooves-1:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|x-x-x-x-x-x-x-x-|x-x-x-x-x-x-x-x-|&S=|----O-------O---|----O-------O---|&K=|o-----o-o-------|o-------o-o-----|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|c-c-c-c-c-c-c-c-|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-1",
+  "sectionId": "basic-drum:grooves-1:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o-----o-o-o-----|&T1=|----------------|&T3=|----------------|&Stickings=|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-1",
+  "sectionId": "basic-drum:grooves-1:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=85&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o---------o---o-|&T1=|----------------|&T3=|----------------|&Stickings=|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-1",
+  "sectionId": "basic-drum:grooves-1:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=85&Measures=2&H=|x-x-x-x-x-x-x-x-|x-x-x-x-x-x-x-x-|&S=|----O-------O---|----O-------O---|&K=|o---------o---o-|o-----o---------|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|c-c-c-c-c-c-c-c-|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-1",
+  "sectionId": "basic-drum:grooves-1:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=85&Measures=4&H=|x-x-x-x-x-x-x-x-|x-x-x-x-x-x-x-x-|x-x-x-x-x-x-x-x-|x-x-x-x-x-xxx-x-|&S=|----O-------O---|----O-------O---|----O-------O---|----O-----O-O---|&K=|o-------o-------|o-------o-------|o-------o-------|o-------o-------|&T1=|----------------|----------------|----------------|----------------|&T3=|----------------|----------------|----------------|----------------|&Stickings=|c-c-c-c-c-c-c-c-|c-c-c-c-c-c-c-c-|c-c-c-c-c-c-c-c-|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-1",
+  "sectionId": "basic-drum:grooves-1:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=85&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|--O-O-------O-O-|&K=|o-----o-o-------|&T1=|----------------|&T3=|----------------|&Stickings=|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-1",
+  "sectionId": "basic-drum:grooves-1:section-7",
+  "displayNumber": 7,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=85&Measures=4&H=|x-x-x-x-x-x-x-x-|x-x-x-x-x-x-x-x-|x-x-x-x-x-x-x-x-|x-x-x-x-x-x-x-x-|&S=|----O-------O---|----O-------O---|----O-------O---|--O---O---O---O-|&K=|o-------o-------|--o---o---o---o-|o-------o-------|o-------o-------|&T1=|----------------|----------------|----------------|----------------|&T3=|----------------|----------------|----------------|----------------|&Stickings=|c-c-c-c-c-c-c-c-|c-c-c-c-c-c-c-c-|c-c-c-c-c-c-c-c-|c-c-c-c-c-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-2",
+  "sectionId": "basic-drum:grooves-2:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|-o--O----o--O---|&K=|o-------o-------|&T1=|----------------|&T3=|----------------|&Stickings=|ccc-c-c-ccc-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-2",
+  "sectionId": "basic-drum:grooves-2:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O--o----O--o|&K=|o-------o-------|&T1=|----------------|&T3=|----------------|&Stickings=|c-c-c-ccc-c-c-cc|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-2",
+  "sectionId": "basic-drum:grooves-2:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O--o-o--O---|&K=|o---------o-----|&T1=|----------------|&T3=|----------------|&Stickings=|c-c-c-ccccc-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-2",
+  "sectionId": "basic-drum:grooves-2:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|-o--O--o-o--O--o|&K=|o-------o-------|&T1=|----------------|&T3=|----------------|&Stickings=|ccc-c-ccccc-c-cc|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-2",
+  "sectionId": "basic-drum:grooves-2:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-O--o--O--o|&K=|o---------o-----|&T1=|----------------|&T3=|----------------|&Stickings=|c-c-c-c-ccc-c-cc|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-2",
+  "sectionId": "basic-drum:grooves-2:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|x-x-x-x-x-x-x-x-|x-x-x-x-x-x-x-x-|&S=|----O--o-o--O---|----O--o-o--O--o|&K=|o---------o-----|--o-------o-----|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|c-c-c-ccccc-c-c-|c-c-c-ccccc-c-cc|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-3",
+  "sectionId": "basic-drum:grooves-3:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o------oo------o|&T1=|----------------|&T3=|----------------|&Stickings=|c-c-c-ccc-c-c-cc|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-3",
+  "sectionId": "basic-drum:grooves-3:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o----o--o----o--|&T1=|----------------|&T3=|----------------|&Stickings=|c-c-ccc-c-c-ccc-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-3",
+  "sectionId": "basic-drum:grooves-3:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o--o----o--o----|&T1=|----------------|&T3=|----------------|&Stickings=|c-ccc-c-c-ccc-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-3",
+  "sectionId": "basic-drum:grooves-3:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o------oo-o-----|&T1=|----------------|&T3=|----------------|&Stickings=|c-c-c-ccc-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-3",
+  "sectionId": "basic-drum:grooves-3:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o-oo---oo-o-----|&T1=|----------------|&T3=|----------------|&Stickings=|c-ccc-ccc-c-c-c-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "grooves-3",
+  "sectionId": "basic-drum:grooves-3:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&H=|x-x-x-x-x-x-x-x-|&S=|----O-------O---|&K=|o--o---oo-o--o--|&T1=|----------------|&T3=|----------------|&Stickings=|c-ccc-ccc-c-ccc-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-1",
+  "sectionId": "basic-drum:fills-1:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=8&Tempo=75&Measures=2&H=|xxxxxxxx|xxxx----|&S=|--O---O-|--O-OOOO|&K=|o---o---|o-------|&T1=|--------|--------|&T3=|--------|--------|&Stickings=|--------|--------|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-1",
+  "sectionId": "basic-drum:fills-1:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=8&Tempo=75&Measures=2&H=|xxxxxxxx|xxxx----|&S=|--O---O-|--O-O---|&K=|o---o---|o-------|&T1=|--------|-----o--|&T3=|--------|------oo|&Stickings=|--------|--------|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-1",
+  "sectionId": "basic-drum:fills-1:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=75&Measures=2&H=|x-x-x-x-x-x-x-x-|x-x-x-x---------|&S=|----O-------O---|----O---O---O---|&K=|o-------o-------|o---------------|&T1=|----------------|----------o--o--|&T3=|----------------|--------------o-|&Stickings=|----------------|--------R-R-RLR-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-1",
+  "sectionId": "basic-drum:fills-1:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=75&Measures=2&H=|x-x-x-x-x-x-x-x-|x-x-x-x---------|&S=|----O-------O---|----O---O---O---|&K=|o-------o-------|o---------------|&T1=|----------------|----------o--o--|&T3=|----------------|--------------o-|&Stickings=|----------------|--------R-R-RLR-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-1",
+  "sectionId": "basic-drum:fills-1:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=75&Measures=2&H=|x-x-x-x-x-x-x-x-|x-x-x-x-----x---|&S=|----O-------O---|----O---O---O---|&K=|o-------o-------|o---------------|&T1=|----------------|---------o---o--|&T3=|----------------|----------o---o-|&Stickings=|----------------|--------RLR-RLR-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-1",
+  "sectionId": "basic-drum:fills-1:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=75&Measures=2&H=|x-x-x-x-x-x-x-x-|------------x---|&S=|----O-------O---|f---O---O---O---|&K=|o-------o-------|--o-------o-----|&T1=|----------------|-----o---o---o--|&T3=|----------------|------o---o---o-|&Stickings=|----------------|R-R-RLR-RLR-RLR-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-2",
+  "sectionId": "basic-drum:fills-2:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=90&Measures=2&H=|x-x-x-x-x-x-x-x-|r---r---r---r---|&S=|----O--o-o--O---|-ooo-oooOooo-ooo|&K=|o---------o-----|o---o---o---o---|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|----------------|RLRLRLRLRLRLRLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-2",
+  "sectionId": "basic-drum:fills-2:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=90&Measures=2&H=|x-x-x-x-x-x-x-x-|--r---r---r---r-|&S=|----O--o-o--O---|oo-ooo-ooo-ooo-o|&K=|o---------o-----|--o---o---o---o-|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|----------------|RLRLRLRLRLRLRLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-2",
+  "sectionId": "basic-drum:fills-2:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=90&Measures=2&H=|x-x-x-x-x-x-x-x-|r-----r-----r---|&S=|----O--o-o--O---|-ooooo-ooooo-ooo|&K=|o---------o-----|o---o-o-----o---|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|----------------|RLRLRLRLRLRLRLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-2",
+  "sectionId": "basic-drum:fills-2:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=90&Measures=2&H=|x-x-x-x-x-x-x-x-|r-r---r-r---r---|&S=|----O--o-o--O---|-o-ooo-o-ooo-ooo|&K=|o---------o-----|o-o---o-o---o---|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|----------------|RLRLRLRLRLRLRLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-3",
+  "sectionId": "basic-drum:fills-3:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|x-x-x-x-x-x-x-x-|----------------|&S=|----O-------O---|OO--OO--OO--OOOO|&K=|o------oo-o-----|--oo--oo--oo----|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|----------------|RL--RL--RL--RLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-3",
+  "sectionId": "basic-drum:fills-3:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|x-x-x-x-x-x-x-x-|----------------|&S=|----O-------O---|OO--OOOOOO--OOOO|&K=|o------oo-o-----|--oo------oo----|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|----------------|RL--RLRLRL--RLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-3",
+  "sectionId": "basic-drum:fills-3:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|x-x-x-x-x-x-x-x-|----------------|&S=|----O-------O---|OOOO--OOOO--OOOO|&K=|o------oo-o-----|----oo----oo----|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|----------------|RLRL--RLRL--RLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-3",
+  "sectionId": "basic-drum:fills-3:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|x-x-x-x-x-x-x-x-|----------------|&S=|----O-------O---|O--OO--OO--OOOOO|&K=|o------oo-o-----|-oo--oo--oo-----|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|----------------|R--LR--LR--LRLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-3",
+  "sectionId": "basic-drum:fills-3:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|x-x-x-x-x-x-x-x-|----------------|&S=|----O-------O---|O--OO--OOOOO--OO|&K=|o------oo-o-----|-oo--oo-----oo--|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|----------------|R--LR--LRLRL--RL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "fills-3",
+  "sectionId": "basic-drum:fills-3:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&H=|x-x-x-x-x-x-x-x-|----------------|&S=|----O-------O---|OO--O--OOOOO--OO|&K=|o------oo-o-----|--oo-oo-----oo--|&T1=|----------------|----------------|&T3=|----------------|----------------|&Stickings=|----------------|RL--R--LRLRL--RL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "independence-1",
+  "sectionId": "basic-drum:independence-1:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&MetronomeFreq=4&H=|----------------|&S=|oooooooooooooooo|&K=|x-x-x-x-x-x-x-x-|&Stickings=|RLRLRLRLRLRLRLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "independence-1",
+  "sectionId": "basic-drum:independence-1:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&MetronomeFreq=4&H=|--------x-------|&S=|oooooooooooooooo|&K=|x---x--ox---x---|&Stickings=|RLRLRLRLRLRLRLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "independence-1",
+  "sectionId": "basic-drum:independence-1:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&MetronomeFreq=4&H=|----------------|----------------|&S=|oooooooooooooooo|oooooooooooooooo|&K=|x-x-x-x-x-x-x-x-|x-x-x-x-x-x-x-x-|&Stickings=|RRLLRRLLRRLLRRLL|RLRRLRLLRLRRLRLL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "independence-1",
+  "sectionId": "basic-drum:independence-1:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&MetronomeFreq=4&H=|----------------|----------------|&S=|oooooooooooooooo|oooooooooooooooo|&K=|x---x---x---x---|x---x---x---x---|&Stickings=|RRLLRRLLRRLLRRLL|RLRRLRLLRLRRLRLL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "independence-1",
+  "sectionId": "basic-drum:independence-1:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&MetronomeFreq=4&H=|----------------|&S=|oo--oo--oo--oo--|&K=|x-Xox-Xox-Xox-Xo|&Stickings=|RL--RL--RL--RL--|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "independence-1",
+  "sectionId": "basic-drum:independence-1:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&MetronomeFreq=4&H=|----------------|&S=|oo--oo--oo--oo--|&K=|x-oox-oox-oox-oo|&Stickings=|RL--RL--RL--RL--|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "independence-1",
+  "sectionId": "basic-drum:independence-1:section-7",
+  "displayNumber": 7,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&MetronomeFreq=4&H=|----------------|&S=|oo--oo--o-o-o-o-|&K=|x-Xox-Xoxoxoxoxo|&Stickings=|RL--RL--R-L-R-L-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "independence-1",
+  "sectionId": "basic-drum:independence-1:section-8",
+  "displayNumber": 8,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=1&MetronomeFreq=4&H=|----------------|&S=|oo--oo--o-o-o-o-|&K=|x-oox-ooxo-oxo-o|&Stickings=|RL--RL--R-L-R-L-|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "independence-1",
+  "sectionId": "basic-drum:independence-1:section-9",
+  "displayNumber": 9,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&MetronomeFreq=4&H=|c---c---c---c---|--c---c---c---c-|&S=|-ooo-ooo-ooo-ooo|oo-ooo-ooo-ooo-o|&K=|X-x-X-x-X-x-X-x-|x-X-x-X-x-X-x-X-|&Stickings=|RLRLRLRLRLRLRLRL|RLRLRLRLRLRLRLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "independence-1",
+  "sectionId": "basic-drum:independence-1:section-10",
+  "displayNumber": 10,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=2&MetronomeFreq=4&H=|c---c---c---c-x-|--c---c---c---c-|&S=|-ooo-ooo-ooo-ooo|oo-ooo-ooo-ooo-o|&K=|X---X---X---X---|x-o-x-o-x-o-x-o-|&Stickings=|RLRLRLRLRLRLRLRL|RLRLRLRLRLRLRLRL|"
+ },
+ {
+  "setId": "basic-drum",
+  "courseId": "independence-1",
+  "sectionId": "basic-drum:independence-1:section-11",
+  "displayNumber": 11,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=80&Measures=6&H=|----------------|----------------|----------------|----------------|----------x-----|----------------|&S=|----------------|----------------|----------------|o-------o-------|o---o---o---o---|o-o-o-o-o-o-o-o-|&K=|x---X---x---X---|x-o-x-o-x-o-x-o-|xo-oxo-oxo-oxo-o|x---X---x---X---|x-o-x-o-x-o-x-o-|xo-oxo-oxo-oxo-o|&T3=|o-------o-------|o---o---o---o---|o-o-o-o-o-o-o-o-|----------------|----------------|----------------|&Stickings=|R-------R-------|R---R---R---R---|R-R-R-R-R-R-R-R-|L-------L-------|L---L---L---L---|L-L-L-L-L-L-L-L-|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-1-6",
+  "sectionId": "stick-control:stick-control-1-6:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRLRLRLRLRLRLRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-1-6",
+  "sectionId": "stick-control:stick-control-1-6:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRLRLRLRLRLRLRLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-1-6",
+  "sectionId": "stick-control:stick-control-1-6:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLLRRLLRRLLRRLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-1-6",
+  "sectionId": "stick-control:stick-control-1-6:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LLRRLLRRLLRRLLRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-1-6",
+  "sectionId": "stick-control:stick-control-1-6:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRRLRLLRLRRLRLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-1-6",
+  "sectionId": "stick-control:stick-control-1-6:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLLRLRRLRLLRLRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-7-12",
+  "sectionId": "stick-control:stick-control-7-12:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLRLLRLRRLRLLRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-7-12",
+  "sectionId": "stick-control:stick-control-7-12:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRLLRLRRLRLLRLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-7-12",
+  "sectionId": "stick-control:stick-control-7-12:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRRLRRRLRRRLRRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-7-12",
+  "sectionId": "stick-control:stick-control-7-12:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LLLRLLLRLLLRLLLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-7-12",
+  "sectionId": "stick-control:stick-control-7-12:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLLLRLLLRLLLRLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-7-12",
+  "sectionId": "stick-control:stick-control-7-12:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRRRLRRRLRRRLRRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-13-18",
+  "sectionId": "stick-control:stick-control-13-18:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRRRLLLLRRRRLLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-13-18",
+  "sectionId": "stick-control:stick-control-13-18:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRLRRLLRLRLRRLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-13-18",
+  "sectionId": "stick-control:stick-control-13-18:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRLRLLRRLRLRLLRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-13-18",
+  "sectionId": "stick-control:stick-control-13-18:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRLRLRRLRLRLRLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-13-18",
+  "sectionId": "stick-control:stick-control-13-18:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRLRLLRLRLRLRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-13-18",
+  "sectionId": "stick-control:stick-control-13-18:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRLRRLRLRLRLLRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-19-24",
+  "sectionId": "stick-control:stick-control-19-24:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRLRRRLRLRLRRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-19-24",
+  "sectionId": "stick-control:stick-control-19-24:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRLRLLLRLRLRLLLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-19-24",
+  "sectionId": "stick-control:stick-control-19-24:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRLRLLLRLRLRLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-19-24",
+  "sectionId": "stick-control:stick-control-19-24:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRLRLRRRLRLRLRRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-19-24",
+  "sectionId": "stick-control:stick-control-19-24:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRLRRRRLRLRLLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-19-24",
+  "sectionId": "stick-control:stick-control-19-24:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLLRLRRLLRRLRLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-25-30",
+  "sectionId": "stick-control:stick-control-25-30:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLLRLLRLLRRLRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-25-30",
+  "sectionId": "stick-control:stick-control-25-30:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLLRRLRLLRRLLRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-25-30",
+  "sectionId": "stick-control:stick-control-25-30:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLLLLRRRRLLLLRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-25-30",
+  "sectionId": "stick-control:stick-control-25-30:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLLRRRLRRLLRRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-25-30",
+  "sectionId": "stick-control:stick-control-25-30:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LLRRLLLRLLRRLLLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-25-30",
+  "sectionId": "stick-control:stick-control-25-30:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLLRLLLRRLLRLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-31-36",
+  "sectionId": "stick-control:stick-control-31-36:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LLRRLRRRLLRRLRRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-31-36",
+  "sectionId": "stick-control:stick-control-31-36:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLLRRRRLLRRLLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-31-36",
+  "sectionId": "stick-control:stick-control-31-36:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRRLRRLRLRRLRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-31-36",
+  "sectionId": "stick-control:stick-control-31-36:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRLLRLLRLRLLRLLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-31-36",
+  "sectionId": "stick-control:stick-control-31-36:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRRLLRLRLRRLLRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-31-36",
+  "sectionId": "stick-control:stick-control-31-36:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRLLRRLRLRLLRRLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-37-42",
+  "sectionId": "stick-control:stick-control-37-42:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRRRLRRRLRRRLRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-37-42",
+  "sectionId": "stick-control:stick-control-37-42:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRLLLRLLLRLLLRLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-37-42",
+  "sectionId": "stick-control:stick-control-37-42:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRRLLLRLRLLRRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-37-42",
+  "sectionId": "stick-control:stick-control-37-42:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRRLRRRLRLLRLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-37-42",
+  "sectionId": "stick-control:stick-control-37-42:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRRLLLLRLRRLLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-37-42",
+  "sectionId": "stick-control:stick-control-37-42:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRLLRRRRLRLLRRRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-43-48",
+  "sectionId": "stick-control:stick-control-43-48:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLLRLLRLRLLRLLRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-43-48",
+  "sectionId": "stick-control:stick-control-43-48:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRRLRRLRLRRLRRLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-43-48",
+  "sectionId": "stick-control:stick-control-43-48:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLLRRLLRRLLRRLLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-43-48",
+  "sectionId": "stick-control:stick-control-43-48:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRRLLRRLLRRLLRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-43-48",
+  "sectionId": "stick-control:stick-control-43-48:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLLRLLLRLRRLRRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-43-48",
+  "sectionId": "stick-control:stick-control-43-48:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLLRLRRRLRRLRLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-49-54",
+  "sectionId": "stick-control:stick-control-49-54:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLLRLLLLRLLRLLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-49-54",
+  "sectionId": "stick-control:stick-control-49-54:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRRLRRRRLRRLRRRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-49-54",
+  "sectionId": "stick-control:stick-control-49-54:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLRRRLRRRLRRRLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-49-54",
+  "sectionId": "stick-control:stick-control-49-54:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LLRLLLRLLLRLLLRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-49-54",
+  "sectionId": "stick-control:stick-control-49-54:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLRLLLRLLRLRRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-49-54",
+  "sectionId": "stick-control:stick-control-49-54:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLRLRRRLLRLRLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-55-60",
+  "sectionId": "stick-control:stick-control-55-60:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLRLLLLRRLRLLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-55-60",
+  "sectionId": "stick-control:stick-control-55-60:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LLRLRRRRLLRLRRRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-55-60",
+  "sectionId": "stick-control:stick-control-55-60:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRRLLLLRRRRLLLLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-55-60",
+  "sectionId": "stick-control:stick-control-55-60:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRRLRLLLRRRLRLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-55-60",
+  "sectionId": "stick-control:stick-control-55-60:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LLLRLRRRLLLRLRRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-55-60",
+  "sectionId": "stick-control:stick-control-55-60:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRRLRRRRLLLRLLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-61-66",
+  "sectionId": "stick-control:stick-control-61-66:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLLLLRRRRLLLLRRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-61-66",
+  "sectionId": "stick-control:stick-control-61-66:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLLLRRRRLRRRLLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-61-66",
+  "sectionId": "stick-control:stick-control-61-66:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRRLLLRRRLLLRRRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-61-66",
+  "sectionId": "stick-control:stick-control-61-66:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LLLRRRLLLRRRLLLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-61-66",
+  "sectionId": "stick-control:stick-control-61-66:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLRRLRRLRRLRLRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-61-66",
+  "sectionId": "stick-control:stick-control-61-66:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LLRLLRLLRLLRLRLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-67-72",
+  "sectionId": "stick-control:stick-control-67-72:section-1",
+  "displayNumber": 1,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLLRLLRLLRLLRLRL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-67-72",
+  "sectionId": "stick-control:stick-control-67-72:section-2",
+  "displayNumber": 2,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LRRLRRLRRLRRLRLR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-67-72",
+  "sectionId": "stick-control:stick-control-67-72:section-3",
+  "displayNumber": 3,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RLRRLLLLRRRRLRLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-67-72",
+  "sectionId": "stick-control:stick-control-67-72:section-4",
+  "displayNumber": 4,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRLLRLRRLLLLRRRR|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-67-72",
+  "sectionId": "stick-control:stick-control-67-72:section-5",
+  "displayNumber": 5,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|LLRRLRLLRRRRLLLL|"
+ },
+ {
+  "setId": "stick-control",
+  "courseId": "stick-control-67-72",
+  "sectionId": "stick-control:stick-control-67-72:section-6",
+  "displayNumber": 6,
+  "scoreQuery": "?TimeSig=4/4&Div=16&Tempo=60&Measures=1&H=|----------------|&S=|oooooooooooooooo|&K=|----------------|&Stickings=|RRRRLLRRLRRLRLRL|"
+ }
+]
