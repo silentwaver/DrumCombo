@@ -29,6 +29,7 @@ import {
   scoreSetMeta,
 } from "../lib/backend";
 import { DrumScore, ScoreMeta } from "../lib/types";
+import { exportRepo } from "../lib/repoExport";
 import { Card, PageHeader } from "../components/ui";
 
 interface MenuState { x: number; y: number; items: MenuEntry[] }
@@ -108,6 +109,13 @@ export default function Library({ embedded = false }: { embedded?: boolean }) {
       const path = await scoreExportMidiToFile(scoreId, dir);
       show(`MIDI 已导出：${path}`);
     } catch (e) { fail(e); }
+  }
+
+  async function doExportLibrary() {
+    await mut(async () => {
+      const p = await exportRepo("library");
+      if (p) show(`已导出：${p}`);
+    });
   }
 
   const openScore = (id: number) => navigate("/scores", { state: { loadScoreId: id } });
@@ -210,6 +218,7 @@ export default function Library({ embedded = false }: { embedded?: boolean }) {
         { label: "重命名…", onClick: () => mut(async () => { await ask("鼓谱新名称", title, async (n) => { await scoreRename(scoreId, n); refresh(); }); }) },
         { label: "五线谱预览", onClick: () => openPreview(scoreId, title) },
         { label: "导出 MIDI", onClick: () => doExport(scoreId) },
+        { label: "导出鼓谱（JSON）…", onClick: () => mut(async () => { const p = await exportRepo("score", { scoreId }); if (p) show(`已导出：${p}`); }) },
         { label: "元数据…", onClick: () => openMeta(scoreId, title) },
         { separator: true, label: "" },
         ...moveEntries,
@@ -250,6 +259,7 @@ export default function Library({ embedded = false }: { embedded?: boolean }) {
         { label: "添加鼓谱到此…", onClick: () => setAddModalFor(folder.id) },
         { label: "粘贴副本到此", disabled: !clipboard, onClick: () => mut(async () => { if (clipboard) await duplicateScore(clipboard.scoreId, folder.id); }) },
         { label: "重命名…", onClick: () => mut(async () => { await ask("重命名文件夹", folder.name, async (n) => { await libFolderRename(folder.id, n); refresh(); }); }) },
+        { label: "导出此文件夹（含子级）…", onClick: () => mut(async () => { const p = await exportRepo("library_folder", { folderId: folder.id }); if (p) show(`已导出：${p}`); }) },
         { separator: true, label: "" },
         { label: "删除文件夹", danger: true, onClick: () => setConfirmReq({ message: `删除文件夹「${folder.name}」及子内容？（鼓谱本体保留）`, fn: async () => { await libFolderDelete(folder.id); refresh(); } }) },
       ],
@@ -268,6 +278,7 @@ export default function Library({ embedded = false }: { embedded?: boolean }) {
         { label: "＋ 新建文件夹", onClick: () => mut(async () => { await ask("文件夹名称", `新文件夹 ${folders.length + 1}`, async (n) => { await libFolderCreate(null, n); refresh(); }); }) },
         { label: "粘贴副本到此", disabled: !clipboard, onClick: () => mut(async () => { if (clipboard) await duplicateScore(clipboard.scoreId, null); }) },
         { label: "导入 MIDI…", onClick: importMidi },
+        { label: "导出整个鼓谱库…", onClick: doExportLibrary },
       ],
     });
   }
@@ -328,7 +339,15 @@ export default function Library({ embedded = false }: { embedded?: boolean }) {
     <>
       {!embedded && <PageHeader title="鼓谱库" subtitle="鼓谱管理" />}
       <div className={embedded ? "space-y-4" : "px-8 pt-4 pb-8 space-y-4 max-w-6xl"}>
-        <div className="flex justify-end">
+        <div className="flex justify-end gap-2">
+          <button
+            onClick={doExportLibrary}
+            disabled={busy}
+            title="文件夹层级 + 归类关系 + 鼓谱数据，导出为 JSON 包"
+            className="px-4 py-2 rounded-lg bg-zinc-800 hover:bg-zinc-700 disabled:opacity-40 text-sm"
+          >
+            ⬆ 导出
+          </button>
           <button onClick={importMidi} disabled={busy} className="px-4 py-2 rounded-lg bg-violet-600 hover:bg-violet-500 disabled:opacity-40 text-sm text-white">
             ⬇ 导入 MIDI
           </button>

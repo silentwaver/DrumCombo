@@ -95,3 +95,27 @@ export function cellsPerMeasure(score: DrumScore): number {
 export function totalCells(score: DrumScore): number {
   return cellsPerMeasure(score) * score.measures;
 }
+
+export const HAND_GLYPH: Record<Hand, string> = { left: "L", right: "R", both: "B", unspecified: "·" };
+export const HAND_LABEL: Record<Hand, string> = { left: "左手", right: "右手", both: "双手", unspecified: "未指定" };
+export const HAND_CLS: Record<Hand, string> = {
+  left: "text-sky-300",
+  right: "text-amber-300",
+  both: "text-violet-300",
+  unspecified: "text-zinc-600",
+};
+
+/** One hand per grid position; stickings are shared by every track that has an event at that cell. */
+export function handMapOf(score: DrumScore): Map<number, Hand> {
+  const map = new Map<number, Hand>();
+  for (const track of score.tracks) {
+    for (const ev of track.events) {
+      if (!ev.sticking) continue;
+      const cur = map.get(ev.position);
+      if (cur === undefined || (cur === "unspecified" && ev.sticking !== "unspecified")) {
+        map.set(ev.position, ev.sticking);
+      }
+    }
+  }
+  return map;
+}

@@ -36,6 +36,9 @@ import {
   Articulation,
   DrumEvent,
   DrumScore,
+  HAND_CLS,
+  HAND_GLYPH,
+  HAND_LABEL,
   INSTRUMENT_LABELS,
   Instrument,
   ROW_ORDER,
@@ -43,6 +46,7 @@ import {
   ScorePositionEvent,
   TempoProgram,
   cellsPerMeasure,
+  handMapOf,
   totalCells,
 } from "../lib/types";
 import { Card } from "../components/ui";
@@ -317,6 +321,9 @@ export default function Scores() {
     const set = new Set<Instrument>([...base, ...present]);
     return ROW_ORDER.filter((i) => set.has(i));
   }, [score]);
+
+  const handMap = useMemo(() => handMapOf(score), [score]);
+  const currentHand = playing && playhead >= 0 ? handMap.get(playhead) : undefined;
 
   const buffer = 8;
   const startCol = Math.max(0, Math.floor(scrollLeft / CELL_W) - buffer);
@@ -755,6 +762,7 @@ export default function Scores() {
         <span className="text-[11px] text-zinc-600">
           {score.measures} 小节 × {cells} 格 = {total} 步{longMode ? " · 超长模式" : ""}
           {playing && playhead >= 0 ? ` · 播放中 §${Math.floor(playhead / cells) + 1}` : ""}
+          {currentHand && <span className={`ml-1 font-semibold ${HAND_CLS[currentHand]}`}>· 当前 {HAND_LABEL[currentHand]}</span>}
         </span>
       </div>
 
@@ -822,6 +830,32 @@ export default function Scores() {
                     <div style={{ width: Math.max(0, (total - endCol) * CELL_W) }} className="shrink-0" />
                   </div>
 
+                  <div className="flex items-center" style={{ height: 24 }}>
+                    <div style={{ width: LABEL_W }} className="shrink-0 text-right pr-2.5 text-[11px] text-zinc-500 select-none sticky left-0 bg-zinc-900 z-10 h-full flex items-center justify-end">
+                      手法
+                    </div>
+                    <div style={{ width: startCol * CELL_W }} className="shrink-0" />
+                    {colRange.map((pos) => {
+                      const hand = handMap.get(pos);
+                      const measureStart = pos % cells === 0;
+                      const isPlayhead = playing && playhead === pos;
+                      return (
+                        <div
+                          key={pos}
+                          style={{ width: CELL_W }}
+                          className={`shrink-0 h-full flex items-center justify-center ${measureStart ? "border-l-2 border-zinc-500" : ""} ${isPlayhead ? "bg-violet-500/25" : ""}`}
+                        >
+                          {hand && (
+                            <span className={`leading-none ${HAND_CLS[hand]} ${isPlayhead ? "text-xs font-bold" : "text-[11px] font-semibold"}`}>
+                              {HAND_GLYPH[hand]}
+                            </span>
+                          )}
+                        </div>
+                      );
+                    })}
+                    <div style={{ width: Math.max(0, (total - endCol) * CELL_W) }} className="shrink-0" />
+                  </div>
+
                   {rows.map((inst) => {
                     const evMap = eventsAt(inst);
                     return (
@@ -844,7 +878,7 @@ export default function Scores() {
                                   e.preventDefault();
                                   onCellClick(inst, pos, true);
                                 }}
-                                title={`${INSTRUMENT_LABELS[inst]} · 小节 ${Math.floor(pos / cells) + 1} 第 ${(pos % cells) + 1} 格${ev ? ` · ${ev.articulation === "accent" ? "重音" : ev.articulation === "flam" ? "flam" : "普通"}` : ""}`}
+                                title={`${INSTRUMENT_LABELS[inst]} · 小节 ${Math.floor(pos / cells) + 1} 第 ${(pos % cells) + 1} 格${ev ? ` · ${ev.articulation === "accent" ? "重音" : ev.articulation === "flam" ? "flam" : "普通"}` : ""}${ev?.sticking ? ` · ${HAND_LABEL[ev.sticking]}` : ""}`}
                                 className={`w-full h-full rounded-md border flex items-center justify-center transition-all duration-75
                                   ${measureStart ? "border-l-2 border-l-zinc-500" : ""}
                                   ${isPlayhead
@@ -870,6 +904,10 @@ export default function Scores() {
                 <span><b className="text-zinc-300">左键</b> 放置/循环力度</span>
                 <span><b className="text-zinc-300">右键</b> 删除</span>
                 <span>● 普通 <span className="text-amber-300">●</span> 重音 <span className="text-pink-400">◍</span> flam <span className="text-amber-400">✕</span> Crash <span className="text-sky-300">◎</span> Ride <span className="text-teal-300">⊙</span> 开镲</span>
+                <span>
+                  手法行：<b className="text-amber-300">R</b> 右手 <b className="text-sky-300">L</b> 左手 <b className="text-violet-300">B</b> 双手
+                  {handMap.size === 0 && <span className="text-zinc-600">（本谱无手法数据）</span>}
+                </span>
                 {playing && <span className="text-violet-400">播放中已锁定编辑</span>}
               </div>
             </>

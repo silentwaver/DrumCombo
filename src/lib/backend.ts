@@ -6,8 +6,8 @@ export interface AppError {
   message: string;
 }
 
-export async function cmd<T>(name: string, args?: Record<string, unknown>): Promise<T> {
-  return await invoke<T>(name, args);
+export async function cmd<T>(name: string, args?: Record<string, unknown> | object): Promise<T> {
+  return await invoke<T>(name, args as Record<string, unknown> | undefined);
 }
 
 export const getSetting = (key: string) =>
@@ -315,3 +315,68 @@ export const scoreRename = (id: number, title: string) => cmd<void>("score_renam
 export const scoreExportMidiToFile = (id: number, dir: string) =>
   cmd<string>("score_export_midi_to_file", { id, dir });
 export const defaultMidiExportDir = () => cmd<string>("default_midi_export_dir");
+
+export type RepoScope =
+  | "all"
+  | "library"
+  | "library_folder"
+  | "score"
+  | "courses"
+  | "course_category"
+  | "tempo"
+  | "task";
+
+export interface RepoExportArgs {
+  path: string;
+  scope: RepoScope;
+  folderId?: number | null;
+  categoryId?: number | null;
+  scoreId?: number | null;
+  taskId?: number | null;
+}
+
+export interface RepoCounts {
+  scores: number;
+  libraryFolders: number;
+  libraryItems: number;
+  courseCategories: number;
+  courseItems: number;
+  tempoTasks: number;
+}
+
+export interface RepoExportResult extends RepoCounts {
+  path: string;
+  scope: string;
+}
+
+export interface RepoScan {
+  scope: string;
+  exportedAt: string;
+  appVersion: string;
+  counts: RepoCounts;
+  conflicts: { scores: string[]; tempoTasks: string[] };
+}
+
+export type RepoConflictMode = "skip" | "overwrite" | "keep_both";
+
+export interface RepoDelta {
+  added: number;
+  updated?: number;
+  unchanged?: number;
+  reused?: number;
+  skipped?: number;
+}
+
+export interface RepoImportResult {
+  scores: RepoDelta;
+  libraryFolders: RepoDelta;
+  libraryItems: RepoDelta;
+  courseCategories: RepoDelta;
+  courseItems: RepoDelta;
+  tempoTasks: RepoDelta;
+}
+
+export const repoExport = (args: RepoExportArgs) => cmd<RepoExportResult>("repo_export", args);
+export const repoImportScan = (path: string) => cmd<RepoScan>("repo_import_scan", { path });
+export const repoImport = (path: string, mode: RepoConflictMode) =>
+  cmd<RepoImportResult>("repo_import", { path, mode });

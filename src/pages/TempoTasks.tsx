@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import ConfirmDialog from "../components/ConfirmDialog";
 import PromptDialog from "../components/PromptDialog";
 import { TempoTask, tempoTaskDelete, tempoTaskList, tempoTaskRename } from "../lib/backend";
+import { exportRepo } from "../lib/repoExport";
 import { TempoProgram, TempoStep } from "../lib/types";
 import { Card, PageHeader } from "../components/ui";
 
@@ -23,6 +24,23 @@ export default function TempoTasks({ embedded = false }: { embedded?: boolean })
   const [err, setErr] = useState<string | null>(null);
   const [confirmReq, setConfirmReq] = useState<{ message: string; fn: () => Promise<void> } | null>(null);
   const [renameConflict, setRenameConflict] = useState<{ target: TempoTask; dupId: number; name: string } | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [toast, setToast] = useState<string | null>(null);
+
+  const show = (m: string) => { setToast(m); setTimeout(() => setToast(null), 3000); };
+
+  async function exportTasks(taskId?: number) {
+    if (busy) return;
+    setBusy(true);
+    try {
+      const p = taskId === undefined ? await exportRepo("tempo") : await exportRepo("task", { taskId });
+      if (p) show(`已导出：${p}`);
+    } catch (e) {
+      setErr(String((e as { message?: string })?.message ?? e));
+    } finally {
+      setBusy(false);
+    }
+  }
 
   function refresh() {
     tempoTaskList().then(setTasks).catch((e) => setErr(String(e?.message ?? e)));
@@ -34,6 +52,16 @@ export default function TempoTasks({ embedded = false }: { embedded?: boolean })
       {!embedded && <PageHeader title="变速任务" subtitle="自动变速程序的保存与管理（节拍器 / 鼓谱工作台共用）" />}
       <div className={embedded ? "space-y-4" : "p-8 max-w-4xl space-y-4"}>
         {err && <div className="bg-red-500/10 border border-red-500/40 text-red-300 text-sm rounded-lg px-4 py-2">{err}</div>}
+        <div className="flex justify-end">
+          <button
+            onClick={() => exportTasks()}
+            disabled={busy}
+            title="所有变速任务导出为 JSON 包"
+            className="px-4 py-2 rounded-lg bg-zinc-800 hover:bg-zinc-700 disabled:opacity-40 text-sm"
+          >
+            ⬆ 导出全部
+          </button>
+        </div>
         <Card title={`已保存任务（${tasks.length}）`}>
           {tasks.length === 0 ? (
             <p className="text-sm text-zinc-600">
@@ -52,6 +80,7 @@ export default function TempoTasks({ embedded = false }: { embedded?: boolean })
                   <span className="text-xs text-zinc-500 flex-1 truncate">{stepSummary(t.program as TempoProgram)}</span>
                   <span className="text-[10px] text-zinc-600 shrink-0">{t.updatedAt.slice(0, 16).replace("T", " ")}</span>
                   <button onClick={() => setPreview(t)} className="text-[11px] px-2 py-1 rounded bg-zinc-800 hover:bg-zinc-700 shrink-0">预览</button>
+                  <button onClick={() => exportTasks(t.id)} className="text-[11px] px-2 py-1 rounded bg-zinc-800 hover:bg-zinc-700 shrink-0">导出</button>
                   <button onClick={() => setRenaming(t)} className="text-[11px] px-2 py-1 rounded bg-zinc-800 hover:bg-zinc-700 shrink-0">重命名</button>
                   <button
                     onClick={() => setConfirmReq({ message: `删除任务「${t.name}」？`, fn: async () => { await tempoTaskDelete(t.id); refresh(); } })}
@@ -141,6 +170,7 @@ export default function TempoTasks({ embedded = false }: { embedded?: boolean })
           onClose={() => setConfirmReq(null)}
         />
       )}
+      {toast && <div className="fixed bottom-6 left-1/2 -translate-x-1/2 bg-zinc-800 border border-zinc-600 text-sm px-5 py-2.5 rounded-xl shadow-xl z-50 max-w-[80vw]">{toast}</div>}
     </>
   );
 }

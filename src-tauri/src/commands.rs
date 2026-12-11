@@ -4,7 +4,7 @@ use serde::Serialize;
 use serde_json::Value;
 use tauri::State;
 
-#[derive(Serialize)]
+#[derive(Debug, Serialize)]
 pub struct AppError {
     pub code: String,
     pub message: String,

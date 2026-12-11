@@ -9,6 +9,7 @@ pub mod db;
 mod library;
 mod midi;
 mod practice;
+mod repo_io;
 pub mod score;
 pub mod separation;
 mod tempo;
@@ -176,6 +177,9 @@ pub fn run() {
             tempo::tempo_task_save,
             tempo::tempo_task_rename,
             tempo::tempo_task_delete,
+            repo_io::repo_export,
+            repo_io::repo_import_scan,
+            repo_io::repo_import,
         ])
         .run(tauri::generate_context!())
         .unwrap_or_else(|e| error!("tauri run failed: {e}"));

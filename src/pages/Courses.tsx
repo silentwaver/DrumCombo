@@ -21,6 +21,7 @@ import {
   scoreList,
 } from "../lib/backend";
 import { ScoreMeta } from "../lib/types";
+import { exportRepo } from "../lib/repoExport";
 import { t } from "../i18n/content";
 import { Card, PageHeader } from "../components/ui";
 
@@ -77,8 +78,14 @@ export default function Courses({ embedded = false }: { embedded?: boolean }) {
   const [confirmReq, setConfirmReq] = useState<{ message: string; fn: () => Promise<void> } | null>(null);
   const ask = (title: string, initial: string, fn: (v: string) => Promise<void>) => setPromptReq({ title, initial, fn });
   const [busy, setBusy] = useState(false);
+  const [toast, setToast] = useState<string | null>(null);
 
-  const mut = async (fn: () => Promise<void>) => { if (busy) return; setBusy(true); try { await fn(); } finally { setBusy(false); } };
+  const show = (m: string) => { setToast(m); setTimeout(() => setToast(null), 3000); };
+  const mut = async (fn: () => Promise<void>) => {
+    if (busy) return;
+    setBusy(true);
+    try { await fn(); } catch (e) { setErr(String((e as { message?: string })?.message ?? e)); } finally { setBusy(false); }
+  };
 
   function refreshCustom() {
     courseCatList().then(setCats).catch(() => {});
@@ -107,6 +114,7 @@ export default function Courses({ embedded = false }: { embedded?: boolean }) {
         { label: "＋ 新建子类别", onClick: () => mut(async () => { await ask("子类别名称", "新类别", async (n) => { await courseCatCreate(cat.id, n); setExpanded((p) => new Set(p).add(cat.id)); refreshCustom(); }); }) },
         { label: "添加已保存鼓谱…", onClick: () => setAddFor(cat.id) },
         { label: "重命名…", onClick: () => mut(async () => { await ask("类别新名称", cat.name, async (n) => { await courseCatRename(cat.id, n); refreshCustom(); }); }) },
+        { label: "导出此类别（含子级）…", onClick: () => mut(async () => { const p = await exportRepo("course_category", { categoryId: cat.id }); if (p) show(`已导出：${p}`); }) },
         { separator: true, label: "" },
         { label: `删除类别（${catItems.length} 项）`, danger: true, onClick: () => setConfirmReq({ message: `删除类别「${cat.name}」及其 ${catItems.length} 项？`, fn: async () => { await courseCatDelete(cat.id); refreshCustom(); } }) },
       ],
@@ -123,6 +131,7 @@ export default function Courses({ embedded = false }: { embedded?: boolean }) {
         { label: "打开（或双击）", onClick: () => navigate("/scores", { state: { loadScoreId: it.scoreId } }) },
         { label: "重命名（仅课程内别名）…", onClick: () => mut(async () => { await ask("课程内名称", it.title, async (n) => { await courseItemRename(it.id, n); refreshCustom(); }); }) },
         { label: "转到鼓谱库对应文件", onClick: () => navigate("/library", { state: { selectScoreId: it.scoreId } }) },
+        { label: "导出鼓谱（JSON）…", onClick: () => mut(async () => { const p = await exportRepo("score", { scoreId: it.scoreId }); if (p) show(`已导出：${p}`); }) },
         { separator: true, label: "" },
         { label: "从类别移除", danger: true, onClick: () => mut(async () => { await courseItemDelete(it.id); refreshCustom(); }) },
       ],
@@ -204,13 +213,23 @@ export default function Courses({ embedded = false }: { embedded?: boolean }) {
           ))}
           <div className="flex-1" />
           {tab === "custom" && (
-            <button
-              onClick={() => mut(async () => { await ask("新类别名称", `新类别 ${cats.length + 1}`, async (n) => { await courseCatCreate(null, n); refreshCustom(); }); })}
-              disabled={busy}
-              className="mb-1 px-4 py-1.5 rounded-lg bg-violet-600 hover:bg-violet-500 disabled:opacity-40 text-sm text-white"
-            >
-              ＋ 新建类别
-            </button>
+            <div className="flex gap-2 mb-1">
+              <button
+                onClick={() => mut(async () => { const p = await exportRepo("courses"); if (p) show(`已导出：${p}`); })}
+                disabled={busy}
+                title="类别层级 + 条目 + 被引用的鼓谱，导出为 JSON 包"
+                className="px-4 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 disabled:opacity-40 text-sm"
+              >
+                ⬆ 导出
+              </button>
+              <button
+                onClick={() => mut(async () => { await ask("新类别名称", `新类别 ${cats.length + 1}`, async (n) => { await courseCatCreate(null, n); refreshCustom(); }); })}
+                disabled={busy}
+                className="px-4 py-1.5 rounded-lg bg-violet-600 hover:bg-violet-500 disabled:opacity-40 text-sm text-white"
+              >
+                ＋ 新建类别
+              </button>
+            </div>
           )}
         </div>
       </div>
@@ -282,6 +301,11 @@ export default function Courses({ embedded = false }: { embedded?: boolean }) {
         </div>
       ) : (
         <div className={embedded ? "pb-4 max-w-5xl" : "px-8 pb-8 max-w-5xl"}>
+          {err && (
+            <div className="bg-red-500/10 border border-red-500/40 text-red-300 text-sm rounded-lg px-4 py-2 mb-3">
+              {err} <button className="underline ml-2" onClick={() => setErr(null)}>关闭</button>
+            </div>
+          )}
           <Card>
             {cats.length === 0 ? (
               <p className="text-sm text-zinc-600 py-4 text-center">尚无自定义类别——右上角「＋ 新建类别」，右键类别可添加鼓谱/导入 MIDI</p>
@@ -337,6 +361,7 @@ export default function Courses({ embedded = false }: { embedded?: boolean }) {
         />
       )}
       {menu && <ContextMenu x={menu.x} y={menu.y} items={menu.items} onClose={() => setMenu(null)} />}
+      {toast && <div className="fixed bottom-6 left-1/2 -translate-x-1/2 bg-zinc-800 border border-zinc-600 text-sm px-5 py-2.5 rounded-xl shadow-xl z-50 max-w-[80vw]">{toast}</div>}
     </>
   );
 }

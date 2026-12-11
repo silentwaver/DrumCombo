@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { DrumEvent, DrumScore, Instrument, cellsPerMeasure } from "../lib/types";
+import { DrumEvent, DrumScore, HAND_GLYPH, HAND_LABEL, Hand, Instrument, cellsPerMeasure, handMapOf } from "../lib/types";
 
 /** percussion staff positions: 0 = top line, +1 per half-step down; negative = above staff */
 const STAFF_POS: Record<Instrument, number> = {
@@ -20,6 +20,13 @@ const STAFF_POS: Record<Instrument, number> = {
 };
 
 const X_HEAD: Set<Instrument> = new Set(["crash", "splash", "ride", "ride_bell", "hi_hat_closed", "hi_hat_pedal"]);
+
+const HAND_FILL: Record<Hand, string> = {
+  left: "#7dd3fc",
+  right: "#fcd34d",
+  both: "#c4b5fd",
+  unspecified: "#52525b",
+};
 
 const COL_W = 15;
 const LINE_GAP = 10;
@@ -84,6 +91,8 @@ export default function StaffNotation({
   const beatsPerMeasure = Math.max(1, Math.round((score.timeSignature[0] * 4) / Math.max(1, score.timeSignature[1])));
   const measureW = beatsPerMeasure * 4 * COL_W;
   const cw = measureW / Math.max(1, cells);
+  const handMap = useMemo(() => handMapOf(score), [score]);
+  const currentHand = playhead >= 0 ? handMap.get(playhead) : undefined;
   const [follow, setFollow] = useState(true);
   const wasPlaying = useRef(playhead >= 0);
 
@@ -147,15 +156,22 @@ export default function StaffNotation({
   return (
     <div className="relative">
       {playhead >= 0 && (
-        <button
-          onClick={() => setFollow((f) => !f)}
-          className={`absolute top-2 right-2 z-10 px-2.5 py-1 rounded-lg text-[11px] border shadow ${
-            follow ? "bg-violet-600/80 border-violet-400 text-white" : "bg-zinc-900 border-zinc-700 text-zinc-400 hover:text-zinc-200"
-          }`}
-          title="播放时自动跟随演奏位置；手动滚轮滚动会暂停跟随，下次播放恢复"
-        >
-          {follow ? "▣ 跟随播放" : "▢ 跟随已暂停（点击恢复）"}
-        </button>
+        <div className="absolute top-2 right-2 z-10 flex items-center gap-2">
+          {currentHand && (
+            <span className="px-2.5 py-1 rounded-lg text-[11px] border shadow bg-zinc-900/90 border-zinc-700 text-zinc-300">
+              当前 <b style={{ color: HAND_FILL[currentHand] }}>{HAND_GLYPH[currentHand]}</b> {HAND_LABEL[currentHand]}
+            </span>
+          )}
+          <button
+            onClick={() => setFollow((f) => !f)}
+            className={`px-2.5 py-1 rounded-lg text-[11px] border shadow ${
+              follow ? "bg-violet-600/80 border-violet-400 text-white" : "bg-zinc-900 border-zinc-700 text-zinc-400 hover:text-zinc-200"
+            }`}
+            title="播放时自动跟随演奏位置；手动滚轮滚动会暂停跟随，下次播放恢复"
+          >
+            {follow ? "▣ 跟随播放" : "▢ 跟随已暂停（点击恢复）"}
+          </button>
+        </div>
       )}
       <div
         ref={wrapRef}
@@ -167,6 +183,7 @@ export default function StaffNotation({
         const startMeasure = row[0];
         const startCell = startMeasure * cells;
         const endCell = (row[row.length - 1] + 1) * cells;
+        const drawnHand = new Set<number>();
         return (
           <div
             key={si}
@@ -206,6 +223,11 @@ export default function StaffNotation({
                   const gap = next ? next.position - ev.position : cells;
                   const flags = flagsFor(gap, score.resolution);
                   const stemH = pos0 <= 4 ? -24 : 24;
+                  const handY = y + (pos0 <= 4 ? 15 : -9);
+                  const atHead = playhead >= 0 && ev.position === playhead;
+                  const hand = handMap.get(ev.position);
+                  const showHand = !!hand && hand !== "unspecified" && !drawnHand.has(ev.position);
+                  if (showHand) drawnHand.add(ev.position);
                   const color = ev.articulation === "accent" ? "#fbbf24" : "#e4e4e7";
                   return (
                     <g key={`${track.instrument}-${ev.position}`} className={onSeek ? "cursor-pointer" : undefined} onClick={() => onSeek?.(ev.position)}>
@@ -223,10 +245,13 @@ export default function StaffNotation({
                       ))}
                       <NoteHead inst={track.instrument} art={ev.articulation} x={x} y={y} />
                       {ev.articulation === "accent" && <path d={`M ${x - 5} ${y - 11} l 5 4 l 5 -4`} fill="none" stroke="#fbbf24" strokeWidth={1.6} />}
-                      {ev.sticking && ev.sticking !== "unspecified" && (
-                        <text x={x} y={y + (pos0 <= 4 ? 15 : -9)} fill="#a78bfa" fontSize={8} textAnchor="middle">
-                          {ev.sticking === "left" ? "L" : ev.sticking === "right" ? "R" : "B"}
-                        </text>
+                      {showHand && hand && (
+                        <g>
+                          {atHead && <circle cx={x} cy={handY - 3.5} r={7} fill="#18181b" stroke={HAND_FILL[hand]} strokeWidth={1.2} />}
+                          <text x={x} y={handY} fill={HAND_FILL[hand]} fontSize={atHead ? 11 : 9.5} fontWeight={atHead ? 700 : 600} textAnchor="middle">
+                            {HAND_GLYPH[hand]}
+                          </text>
+                        </g>
                       )}
                     </g>
                   );
@@ -254,4 +279,4 @@ export default function StaffNotation({
 }
 
 export const STAFF_LEGEND =
-  "谱位：✕ 镲片/踩镲（开镲=○）· 椭圆 军鼓/通鼓/底鼓 · ＞ 重音 · 小音符 flam · L/R/B 手法；符尾数=时值（0=四分,1=八分,2=十六分,3=三十二分,4=六十四分及以下）";
+  "谱位：✕ 镲片/踩镲（开镲=○）· 椭圆 军鼓/通鼓/底鼓 · ＞ 重音 · 小音符 flam · L/R/B 手法（橙=右手，蓝=左手，紫=双手；播放头所在音符带圆圈）· 符尾数=时值（0=四分,1=八分,2=十六分,3=三十二分,4=六十四分及以下）";
