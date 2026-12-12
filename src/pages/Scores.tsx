@@ -29,6 +29,7 @@ import {
   scoreSave,
   scoreStop,
   scoreToQuery,
+  taskReport,
 } from "../lib/backend";
 import type { CourseCategory, CourseItem, LibFolder, LibItem } from "../lib/backend";
 import { t } from "../i18n/content";
@@ -149,6 +150,7 @@ export default function Scores() {
   const scoreRef = useRef(score);
   scoreRef.current = score;
   const courseRef = useRef<string | null>(null);
+  const taskRef = useRef<{ id: number; startBpm: number | null; label: string } | null>(null);
   const playStartedAt = useRef<number | null>(null);
   const location = useLocation();
 
@@ -174,6 +176,12 @@ export default function Scores() {
     const s = scoreRef.current;
     practiceLog(courseRef.current ? "course" : "score", s.title, Math.round(s.tempo), Math.round(minutes * 10) / 10).catch(() => {});
     if (courseRef.current) progressSet(courseRef.current, "done", Math.round(s.tempo)).catch(() => {});
+    // a finished calendar task is reported once; task completion stays separate from score mastery
+    const task = taskRef.current;
+    if (task) {
+      taskRef.current = null;
+      taskReport(task.id, Math.round(s.tempo), Math.round(minutes * 10) / 10).catch(() => {});
+    }
   }
 
   function refreshSaved() {
@@ -234,7 +242,16 @@ export default function Scores() {
   }, [viewMode]);
 
   useEffect(() => {
-    const state = location.state as { query?: string; title?: string; sectionId?: string; loadScoreId?: number; score?: DrumScore } | null;
+    const state = location.state as {
+      query?: string;
+      title?: string;
+      sectionId?: string;
+      loadScoreId?: number;
+      score?: DrumScore;
+      taskId?: number;
+      taskLabel?: string;
+      startBpm?: number | null;
+    } | null;
     if (state?.score) {
       stopPlayback();
       setScore(state.score);
@@ -243,7 +260,10 @@ export default function Scores() {
       return;
     }
     if (state?.loadScoreId) {
-      loadSavedScore(state.loadScoreId);
+      loadSavedScore(
+        state.loadScoreId,
+        state.taskId ? { id: state.taskId, startBpm: state.startBpm ?? null, label: state.taskLabel ?? "" } : null,
+      );
       window.history.replaceState({}, "");
       return;
     }
@@ -522,15 +542,18 @@ export default function Scores() {
     showToast(`已保存为新副本：${candidate}`);
   }
 
-  async function loadSavedScore(id: number) {
+  async function loadSavedScore(id: number, task?: { id: number; startBpm: number | null; label: string } | null) {
     try {
       const s = (await scoreLoad(id)) as DrumScore;
       stopPlayback();
+      taskRef.current = task ?? null;
+      if (task?.startBpm) s.tempo = Math.min(300, Math.max(30, task.startBpm));
       setScore(s);
       courseRef.current = null;
       if (s.measures > 32) setLongMode(true);
       recentScoreAdd("score", id, null, s.title, null).catch(() => {});
       refreshSaved();
+      if (task) showToast(`日历任务：${task.label || s.title} · 练习停止后自动更新任务状态`);
     } catch (e) {
       fail(e);
     }

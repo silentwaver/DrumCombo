@@ -380,3 +380,117 @@ export const repoExport = (args: RepoExportArgs) => cmd<RepoExportResult>("repo_
 export const repoImportScan = (path: string) => cmd<RepoScan>("repo_import_scan", { path });
 export const repoImport = (path: string, mode: RepoConflictMode) =>
   cmd<RepoImportResult>("repo_import", { path, mode });
+
+// ---------------------------------------------------------------- training
+
+export type PlanKind = "technique" | "song" | "mixed" | "custom";
+export type PlanStatus = "active" | "paused" | "done" | "archived";
+export type TaskStatus = "pending" | "doing" | "done" | "partial" | "skipped";
+
+export interface PlanMeta {
+  id: number;
+  name: string;
+  description: string;
+  kind: string;
+  status: string;
+  startDate: string | null;
+  endDate: string | null;
+  createdAt: string;
+  updatedAt: string;
+  scoreCount: number;
+}
+
+/** Training params live on the plan item only; the score body is never touched. */
+export interface PlanItem {
+  id: number;
+  planId: number;
+  scoreId: number;
+  sort: number;
+  title: string;
+  scoreUpdatedAt: string;
+  targetBpm: number | null;
+  startBpm: number | null;
+  minutes: number | null;
+  repeats: number | null;
+  note: string;
+}
+
+export interface PlanDetail extends PlanMeta {
+  items: PlanItem[];
+}
+
+export interface TrainingTask {
+  id: number;
+  date: string;
+  sort: number;
+  planId: number | null;
+  planName: string | null;
+  planItemId: number | null;
+  scoreId: number;
+  title: string;
+  targetBpm: number | null;
+  startBpm: number | null;
+  minutes: number | null;
+  repeats: number | null;
+  note: string;
+  status: string;
+  achievedBpm: number | null;
+  doneAt: string | null;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface TrainingParams {
+  targetBpm?: number | null;
+  startBpm?: number | null;
+  minutes?: number | null;
+  repeats?: number | null;
+  note?: string | null;
+}
+
+export interface TaskEntry extends TrainingParams {
+  scoreId: number;
+  planId?: number | null;
+  planItemId?: number | null;
+}
+
+export interface TaskReport {
+  id: number;
+  status: string;
+  achievedBpm: number | null;
+  bpmReached: boolean;
+  timeReached: boolean;
+}
+
+export const planList = () => cmd<PlanMeta[]>("plan_list");
+export const planGet = (id: number) => cmd<PlanDetail>("plan_get", { id });
+export const planSave = (args: {
+  id?: number | null;
+  name: string;
+  description?: string | null;
+  kind?: string | null;
+  status?: string | null;
+  startDate?: string | null;
+  endDate?: string | null;
+}) => cmd<number>("plan_save", args);
+export const planDuplicate = (id: number, name?: string | null) =>
+  cmd<number>("plan_duplicate", { id, name: name ?? null });
+export const planDelete = (id: number) => cmd<void>("plan_delete", { id });
+export const planSetStatus = (id: number, status: string) => cmd<void>("plan_set_status", { id, status });
+export const planItemAdd = (args: { planId: number; scoreIds: number[] } & TrainingParams) =>
+  cmd<number[]>("plan_item_add", args);
+export const planItemUpdate = (args: { id: number } & TrainingParams) => cmd<void>("plan_item_update", args);
+export const planItemRemove = (id: number) => cmd<void>("plan_item_remove", { id });
+export const planItemReorder = (ids: number[]) => cmd<void>("plan_item_reorder", { ids });
+
+export const taskList = (from: string, to: string) => cmd<TrainingTask[]>("task_list", { from, to });
+export const taskAdd = (date: string, entries: TaskEntry[]) => cmd<number[]>("task_add", { date, entries });
+export const taskUpdate = (args: { id: number } & TrainingParams) => cmd<void>("task_update", args);
+export const taskSetStatus = (id: number, status: string) => cmd<void>("task_set_status", { id, status });
+export const taskMove = (id: number, date: string) => cmd<void>("task_move", { id, date });
+export const taskDuplicate = (id: number, date?: string | null) =>
+  cmd<number>("task_duplicate", { id, date: date ?? null });
+export const taskDelete = (id: number) => cmd<void>("task_delete", { id });
+export const taskReorder = (ids: number[]) => cmd<void>("task_reorder", { ids });
+export const taskReport = (id: number, achievedBpm: number | null, minutes: number) =>
+  cmd<TaskReport>("task_report", { id, achievedBpm, minutes });

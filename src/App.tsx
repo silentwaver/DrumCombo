@@ -12,6 +12,8 @@ import Analysis from "./pages/Analysis";
 import PdfPage from "./pages/PdfPage";
 import Midi from "./pages/Midi";
 import Practice from "./pages/Practice";
+import TrainingPlans from "./pages/TrainingPlans";
+import Calendar from "./pages/Calendar";
 import Settings from "./pages/Settings";
 import Ai from "./pages/Ai";
 import { SHOW_ANALYSIS } from "./lib/flags";
@@ -25,6 +27,8 @@ const nav = [
   { to: "/pdf", label: "PDF 鼓谱", icon: "▣" },
   { to: "/midi", label: "MIDI 电子鼓", icon: "⬡" },
   { to: "/practice", label: "练习记录", icon: "◷" },
+  { to: "/plans", label: "训练计划", icon: "≣" },
+  { to: "/calendar", label: "训练日历", icon: "▦" },
   { to: "/ai", label: "AI 教练", icon: "✦" },
   { to: "/settings", label: "设置", icon: "⚙" },
 ];
@@ -81,6 +85,8 @@ export default function App() {
           <Route path="/pdf" element={<PdfPage />} />
           <Route path="/midi" element={<Midi />} />
           <Route path="/practice" element={<Practice />} />
+          <Route path="/plans" element={<TrainingPlans />} />
+          <Route path="/calendar" element={<Calendar />} />
           <Route path="/ai" element={<Ai />} />
           <Route path="/settings" element={<Settings />} />
         </Routes>

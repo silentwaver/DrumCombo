@@ -13,6 +13,7 @@ mod repo_io;
 pub mod score;
 pub mod separation;
 mod tempo;
+mod training;
 
 use log::error;
 use tauri::Manager;
@@ -180,6 +181,25 @@ pub fn run() {
             repo_io::repo_export,
             repo_io::repo_import_scan,
             repo_io::repo_import,
+            training::plan_list,
+            training::plan_get,
+            training::plan_save,
+            training::plan_duplicate,
+            training::plan_delete,
+            training::plan_set_status,
+            training::plan_item_add,
+            training::plan_item_update,
+            training::plan_item_remove,
+            training::plan_item_reorder,
+            training::task_list,
+            training::task_add,
+            training::task_update,
+            training::task_set_status,
+            training::task_move,
+            training::task_duplicate,
+            training::task_delete,
+            training::task_reorder,
+            training::task_report,
         ])
         .run(tauri::generate_context!())
         .unwrap_or_else(|e| error!("tauri run failed: {e}"));

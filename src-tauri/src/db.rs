@@ -11,6 +11,7 @@ const MIGRATIONS: &[&str] = &[
     include_str!("../migrations/004_category_nesting.sql"),
     include_str!("../migrations/005_ai_chats.sql"),
     include_str!("../migrations/006_tempo_tasks.sql"),
+    include_str!("../migrations/007_training.sql"),
 ];
 
 pub fn open_and_migrate(path: &Path) -> Result<Connection> {
